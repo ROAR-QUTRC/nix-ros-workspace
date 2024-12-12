@@ -1,13 +1,11 @@
 {
   lib,
-  runCommand,
   writeShellScriptBin,
   buildROSEnv,
   buildROSWorkspace,
   mkShell,
   python3,
   colcon,
-  rmw-fastrtps-dynamic-cpp,
   ros-core,
   workspace-autocomplete-setup,
   manualDomainId ? builtins.getEnv "NRWS_DOMAIN_ID",
