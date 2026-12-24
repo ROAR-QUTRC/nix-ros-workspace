@@ -29,5 +29,10 @@
       {
         formatter = pkgs.nixfmt-tree;
       }
-    );
+    )
+    // {
+      overlays = {
+        default = (import ./overlay);
+      };
+    };
 }
